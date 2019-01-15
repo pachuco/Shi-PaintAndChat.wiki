@@ -14,3 +14,6 @@ Faithful JavaScript port/remake of PaintBBS.
 BBSPainter. Older, open-source drawing applet.
 * http://www.geocities.co.jp/SiliconValley-SanJose/8609/java/bbspainter/
 * http://www.geocities.co.jp/SiliconValley-SanJose/8609/java/bbspainter/bbspainter_geo.lzh
+
+ChibiPaintMod. Modded for running on desktop.
+* https://github.com/Predelnik/ChibiPaintMod
