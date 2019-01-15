@@ -1,3 +1,3 @@
 Welcome to the Shi-PaintAndChat wiki!
-* [Links to other ShiPainter/Paintchat/PaintBBS pages](Links)
+* [Links to related resources](Links)
 * [Sourcecode map](SourceMap)
