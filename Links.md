@@ -7,3 +7,4 @@ Custom, simplified server.
 Client includes aditional GUI(saistyle mode).
 * https://github.com/jsonUK/ShiChan-Paintchat-Server
 * https://github.com/jsonUK/ShiChan-Paintchat-Client
+
