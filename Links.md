@@ -9,4 +9,4 @@ Client includes additional GUI(saistyle mode).
 * https://github.com/jsonUK/ShiChan-Paintchat-Client
 
 Faithful JavaScript port/remake of PaintBBS.
-https://github.com/funige/neo
+* https://github.com/funige/neo
