@@ -10,3 +10,7 @@ Client includes additional GUI(saistyle mode).
 
 Faithful JavaScript port/remake of PaintBBS.
 * https://github.com/funige/neo
+
+BBSPainter. Older, open-source drawing applet.
+* http://www.geocities.co.jp/SiliconValley-SanJose/8609/java/bbspainter/
+* http://www.geocities.co.jp/SiliconValley-SanJose/8609/java/bbspainter/bbspainter_geo.lzh
